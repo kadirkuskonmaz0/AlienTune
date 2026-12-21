@@ -1,0 +1,15 @@
+# Maven build output
+target/
+
+# AlienTune runtime user data
+hangar/
+backups/
+drivers/
+tools/
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
